@@ -9,7 +9,7 @@
 <style>
   :root {
     --bg: #fbfbf9;
-    --grid: rgba(36, 86, 166, 0.055);
+    --grid: rgba(36, 86, 166, 0.03);
     --text: #182236;
     --muted: #5c6778;
     --line: #dde1e6;
@@ -82,7 +82,7 @@
   }
   .sec-label::after { content: ''; flex: 1; border-top: 1px solid var(--line); }
   .sec-label .no { color: var(--accent); }
-  .stops { display: grid; grid-template-columns: repeat(4, 1fr); position: relative; }
+  .stops { display: grid; grid-template-columns: repeat(5, 1fr); position: relative; }
   .stops::before {
     content: ''; position: absolute; top: 5px; left: 4%; right: 4%;
     border-top: 1px dashed var(--accent);
@@ -162,9 +162,9 @@
   <div class="hero">
     <div>
       <h1>Kavi (Yomal Kavinda) Senewiratne</h1>
-      <p class="lede">I'm a robotics engineer and technical leader in Austin, TX. As <strong>Team Lead, Application Engineering</strong> at <a href="https://apptronik.com" target="_blank" rel="noopener">Apptronik</a>, I own the technical path of humanoid deployments — from understanding the customer's problem to a validated system doing productive work on their floor, for customers like Mercedes-Benz, GXO and John Deere.</p>
+      <p class="lede">I'm a robotics engineer in Austin, TX. In January 2027 I start my Ph.D. with <a href="https://ae.utexas.edu/person/luis-sentis/" target="_blank" rel="noopener">Prof. Luis Sentis</a> at the <a href="https://sites.utexas.edu/hcrl/" target="_blank" rel="noopener">Human Centered Robotics Lab</a> at UT Austin. My topic is <strong>AI physical safety for humanoids</strong>: learned models that predict the consequences of whole-body actions, so a balancing robot can plan long-horizon tasks safely around people.</p>
+      <p class="lede">I come to this from the factory floor. As <strong>Team Lead, Application Engineering</strong> at <a href="https://apptronik.com" target="_blank" rel="noopener">Apptronik</a> I own the technical path of humanoid deployments for Mercedes-Benz, GXO and John Deere, co-lead the safety concept for the humanoid work cell, and sit on ISO/TC 299/WG 12, the committee writing the first safety standard for dynamically stable robots.</p>
       <p class="lede">Before that I co-architected the Fleet Management System at <a href="https://agilityrobotics.com" target="_blank" rel="noopener">Agility Robotics</a> and completed an M.S. in Robotics at Oregon State University with a thesis on decentralized multi-robot exploration through deep imitation learning.</p>
-      <p class="lede"><strong>Research interest:</strong> physical AI safety for humanoids — learned models that predict the consequences of whole-body actions and support safe long-horizon planning.</p>
       <div class="links">
         <a href="mailto:kavi.senewiratne@gmail.com"><svg class="icon" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email</a>
         <a href="https://linkedin.com/in/kavisen" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
@@ -193,10 +193,15 @@
         <h3>Corvallis (OR), USA</h3>
         <p>M.S. Robotics at OSU; fleet software for Digit at Agility Robotics.</p>
       </div>
-      <div class="stop here">
-        <span class="yrs">2024–now</span>
+      <div class="stop">
+        <span class="yrs">2024–26</span>
         <h3>Austin (TX), USA</h3>
-        <p>Humanoid deployments at Apptronik for Fortune 500 customers.</p>
+        <p>Humanoid deployments at Apptronik for Fortune 500 customers; work-cell safety concept.</p>
+      </div>
+      <div class="stop here">
+        <span class="yrs">2027–</span>
+        <h3>UT Austin, USA</h3>
+        <p>Ph.D. with Luis Sentis, Human Centered Robotics Lab: AI physical safety for humanoids.</p>
       </div>
     </div>
   </section>
@@ -213,7 +218,7 @@
       <div>
         <h3>Decentralized Multi-Robot Exploration with Sparse Communication through Deep Imitation Learning</h3>
         <div class="venue"><b>M.S. Thesis</b> · Oregon State University, 2022 · Advisor: Geoffrey A. Hollinger</div>
-        <p class="desc">An AlphaGo-inspired imitation-learning approach that keeps robot teams coordinating when communication is sparse or drops out, trained at scale on a purpose-built 2D underwater multi-robot simulator.</p>
+        <p class="desc">I trained a CNN in PyTorch to imitate a centralized oracle planner and used it as the reward function inside Monte Carlo Tree Search, so each robot plans on its own yet stays coordinated with teammates it cannot talk to. The method beat every baseline at all communication levels and scaled from 4 to 16 robots without retraining.</p>
         <div class="links">
           <a href="https://ir.library.oregonstate.edu/concern/graduate_thesis_or_dissertations/h128nn52v" target="_blank" rel="noopener">Thesis (OSU library)</a>
           <a href="contributions.html#thesis">Read more</a>
@@ -230,7 +235,7 @@
       <div>
         <h3>Path planning for an autonomous underwater vehicle</h3>
         <div class="venue"><b>Graduate Research Assistant</b> · OSU, with UW Applied Physics Lab &amp; NAVFAC, 2021–22</div>
-        <p class="desc">Local and global path planning for subsea turbine inspection: RRT-Connect via OMPL, optimized viewpoint generation and planner visualizations — developed in simulation, validated on hardware.</p>
+        <p class="desc">My part of the RAVEN inspection pipeline: the viewpoint optimization that turns hundreds of candidate views into a sparse set aimed at the structure, the local planner (RRT-Connect via OMPL with octree collision checking), and the RViz visualization that made planner decisions debuggable. Built in Gazebo, validated in the test tank and in open water.</p>
         <div class="links"><a href="contributions.html#auv">Read more</a></div>
         <div class="tags"><span>OMPL</span><span>RRT-Connect</span><span>Field Robotics</span></div>
       </div>
@@ -243,8 +248,8 @@
       </figure>
       <div>
         <h3>Humanoid deployments for Fortune 500 customers</h3>
-        <div class="venue"><b>Lead Solution Architect / Team Lead</b> · Apptronik, 2024–now</div>
-        <p class="desc">Owning the technical path from customer problem to validated deployment of Apollo — planning, integration and on-site technical validation for Mercedes-Benz, GXO and John Deere, leading a team of 4 (soon 6) engineers. Safety-concept co-lead; TÜV Rheinland Functional Safety Engineer.</p>
+        <div class="venue"><b>Team Lead, Application Engineering</b> · Apptronik, 2024–now</div>
+        <p class="desc">I own the technical path from customer problem to validated deployment of Apollo: deployment architecture, integration and on-site validation for Mercedes-Benz, GXO and John Deere, with three deployments led at Mercedes-Benz and a team of 4 engineers growing to 6. I co-lead the safety concept for the humanoid work cell as a TÜV Rheinland Functional Safety Engineer and serve on ISO/TC 299/WG 12, the committee writing the safety standard for dynamically stable robots.</p>
         <div class="links"><a href="contributions.html#apptronik">Read more</a></div>
         <div class="tags"><span>Solution Architecture</span><span>Functional Safety</span><span>Deployment</span></div>
       </div>
@@ -258,7 +263,7 @@
       <div>
         <h3>Fleet management &amp; workcell safety for Digit</h3>
         <div class="venue"><b>Application Engineer</b> · Agility Robotics, 2022–24</div>
-        <p class="desc">Co-architected the Fleet Management System coordinating Digit fleets in live Amazon and Toyota warehouses — tasking, data collection and analysis, customer-system integration. Led the customer-PLC-to-FMS integration and built the company's first PLC-based workcell safety system.</p>
+        <p class="desc">I co-architected the Fleet Management System that ran the world's first commercial multi-robot humanoid deployment (four Digits in one Amazon cell, 2023) and the Toyota deployments: task dispatch, operational data, customer-system integration. I led the integration between the customer's PLC and the fleet manager and delivered Agility's first PLC-based work-cell safety integration under ISO 10218.</p>
         <div class="links"><a href="contributions.html#agility">Read more</a></div>
         <div class="tags"><span>Fleet Management</span><span>PLC / Safety</span><span>Systems Integration</span></div>
       </div>
@@ -290,7 +295,7 @@
 
 <footer>
   Kavi Senewiratne · Austin, TX · <a href="https://linkedin.com/in/kavisen" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/kavi-senewiratne" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:kavi.senewiratne@gmail.com">kavi.senewiratne@gmail.com</a>
-  <div style="margin-top: 6px; font-size: 12.5px;">Last updated: September 12, 2026</div>
+  <div style="margin-top: 6px; font-size: 12.5px;">Last updated: December 1, 2026</div>
 </footer>
 </body>
 </html>
