@@ -96,6 +96,19 @@
     display: flex; align-items: center;
   }
 
+  /* my contribution panel */
+  .mine {
+    border: 1px solid var(--text); border-radius: 3px; background: rgba(255,255,255,.8);
+    box-shadow: 8px 8px 0 var(--accent-soft); padding: 14px 18px 10px; margin: 0 0 30px; max-width: 46rem;
+  }
+  .mine .lbl {
+    font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 600;
+    letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px;
+  }
+  section.entry .mine ul { margin: 0 0 4px 1.1em; font-size: 14.5px; line-height: 1.5; }
+  section.entry .mine li { margin-bottom: 5px; }
+  .mine li::marker { color: var(--accent); }
+
   /* comparison table (challenge/contribution) */
   table.plain { border-collapse: collapse; margin: 0 0 22px; font-size: 14.5px; max-width: 46rem; background: rgba(255,255,255,.65); }
   table.plain th, table.plain td { border: 1px solid var(--line); padding: 9px 13px; text-align: left; vertical-align: top; }
@@ -239,6 +252,13 @@
       <div class="k">Also listed in</div><div><a href="https://research.engr.oregonstate.edu/rdml/publications" target="_blank" rel="noopener">RDML publications index</a></div>
     </div>
 
+    <div class="mine"><div class="lbl">My contribution</div><ul>
+      <li>Designed the decentralized planner: Monte Carlo Tree Search with a learned reward function, so each robot plans alone and stays coordinated without messages.</li>
+      <li>Trained the CNN (2.09&nbsp;M parameters, PyTorch) by imitating a centralized oracle planner with ground-truth information, on 150,000 samples per map.</li>
+      <li>Found and fixed a distribution-shift failure: belief maps go stale during MCTS lookahead; solved by augmenting the training set with synthetic rollout data.</li>
+      <li>Built the evaluation: sensor-coverage, greedy and random baselines on two maps, 100 trials each; beat every baseline at all communication levels and scaled from 4 to 16 robots without retraining.</li>
+    </ul></div>
+
     <p><strong>The research question.</strong> <em>How do multiple robots coordinate to maximize the area explored</em> — in oceans, caves, and on other planets — when they cannot rely on continuous communication? Coordination schemes that assume a shared map or a central planner fail exactly where these robots are most needed.</p>
 
     <p><strong>The approach.</strong> Decentralized exploration in which coordination is <strong>implicit</strong> rather than communicated. A convolutional neural network is trained by imitation learning to act as a <strong>heuristic for Monte Carlo Tree Search</strong>, so each robot plans its own actions while behaving in a way that is consistent with what its teammates are likely to do — without needing to talk to them.</p>
@@ -322,6 +342,13 @@
       <div class="k">Project goal</div><div>3D reconstruction of underwater turbines</div>
       <div class="k">My part</div><div>Viewpoint optimization and local path planning</div>
     </div>
+
+    <div class="mine"><div class="lbl">My contribution</div><ul>
+      <li>Viewpoint optimization: hundreds of candidate views reduced to a sparse set oriented at the structure being inspected (FIG. 2.3).</li>
+      <li>Local planner: RRT-Connect via OMPL with octree collision checking, plus sonar sweep control.</li>
+      <li>RViz visualization of the RRT tree, the selected path and the sonar point cloud, the tool that made planner decisions debuggable (FIG. 2.4).</li>
+      <li>Validation from simulation to hardware: Gazebo, then the test tank, then open-water night operation (FIG. 2.6).</li>
+    </ul></div>
 
     <figure class="half">
       <div class="frame"><img src="https://osu-wams-blogs-uploads.s3.amazonaws.com/blogs.dir/4109/files/2020/11/marburg_uuv2-1024x846.png" alt="The RAVEN unmanned underwater vehicle"></div>
@@ -458,6 +485,14 @@
       <div class="k">Also</div><div>Co-lead of the safety concept for the humanoid work cell (see <a href="#safety">3b</a>)</div>
     </div>
 
+    <div class="mine"><div class="lbl">My contribution</div><ul>
+      <li>Deployment architecture per customer: robot configuration, end effector, perception, fixturing, work-cell layout, IT/network and integration into customer systems.</li>
+      <li>Three deployments led at Mercedes-Benz, including on-site commissioning and technical validation against production conditions.</li>
+      <li>Co-lead of the safety concept for the humanoid work cell; certified Functional Safety Engineer, TÜV Rheinland (EN ISO 13849-1/-2, EN 62061), see <a href="#safety">3b</a>.</li>
+      <li>Member of the ISO committee writing the first humanoid robot safety standard (ISO/TC 299/WG 12).</li>
+      <li>Technical lead of a team of 4 engineers, growing to 6, across parallel customer programs.</li>
+    </ul></div>
+
     <figure>
       <div class="pipe-row stack-mobile">
         <div class="stage">
@@ -553,6 +588,13 @@
       <div class="k">Integration lead for</div><div>Customer safety system ↔ our fleet manager</div>
       <div class="k">Deployments</div><div>World's first commercial multi-robot humanoid deployment — <strong>Amazon, 2023</strong> — and deployments at Toyota</div>
     </div>
+
+    <div class="mine"><div class="lbl">My contribution</div><ul>
+      <li>Co-architected the Fleet Management System: multi-robot coordination, task dispatch, operational data collection and analysis, customer-system integration.</li>
+      <li>Led the integration between the customer's PLC and the fleet manager: signal interface and semantics, handshakes, interlocks, explicit failure behaviour.</li>
+      <li>Delivered Agility's first PLC-based work-cell safety integration under ISO 10218 / ANSI-RIA.</li>
+      <li>Implemented a range of Digit v2 use cases through the SDK, on classical control with fiducial markers.</li>
+    </ul></div>
 
     <figure>
       <div class="pipe-row stack-mobile">
