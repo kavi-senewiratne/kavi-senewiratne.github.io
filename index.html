@@ -201,12 +201,12 @@
       <div>
         <h3>Decentralized Multi-Robot Exploration with Sparse Communication through Deep Imitation Learning</h3>
         <div class="venue"><b>M.S. Thesis</b> · Oregon State University, 2022 · Advisor: Geoffrey A. Hollinger</div>
-        <p class="desc">Robot teams that keep coordinating when communication is sparse or drops out: a learned reward function inside Monte Carlo Tree Search, so each robot plans on its own yet behaves consistently with its teammates.</p>
+        <p class="desc">Robot teams that keep coordinating when communication drops out.</p>
         <div class="mine"><div class="lbl">My contribution</div><ul>
-          <li>Designed the decentralized planner: MCTS with a learned reward function, so each robot plans alone and stays coordinated without messages.</li>
-          <li>Trained the CNN (2.09&nbsp;M parameters, PyTorch) by imitating a centralized oracle planner with ground-truth information.</li>
-          <li>Found and fixed a distribution-shift failure: belief maps go stale during MCTS lookahead; solved by adding synthetic rollout data to the training set.</li>
-          <li>Evaluated against sensor-coverage, greedy and random baselines on two maps, 100 trials each; beat every baseline at all communication levels and scaled from 4 to 16 robots without retraining.</li>
+          <li>Decentralized planner: MCTS with a learned reward function.</li>
+          <li>Trained the CNN (PyTorch) by imitating a centralized oracle planner.</li>
+          <li>Found and fixed a distribution-shift failure with synthetic rollout data.</li>
+          <li>Beat every baseline; scaled from 4 to 16 robots without retraining.</li>
         </ul></div>
         <div class="links">
           <a href="https://ir.library.oregonstate.edu/concern/graduate_thesis_or_dissertations/h128nn52v" target="_blank" rel="noopener">Thesis (OSU library)</a>
@@ -224,12 +224,12 @@
       <div>
         <h3>Path planning for an autonomous underwater vehicle</h3>
         <div class="venue"><b>Graduate Research Assistant</b> · OSU, with UW Applied Physics Lab &amp; NAVFAC, 2021–22</div>
-        <p class="desc">Path planning for the RAVEN vehicle inspecting subsea turbines, from Gazebo simulation to the test tank and open water.</p>
+        <p class="desc">Path planning for a subsea inspection vehicle, from simulation to open water.</p>
         <div class="mine"><div class="lbl">My contribution</div><ul>
-          <li>Viewpoint optimization: hundreds of candidate views reduced to a sparse set oriented at the structure being inspected.</li>
-          <li>Local planner: RRT-Connect via OMPL with octree collision checking, plus sonar sweep control.</li>
-          <li>RViz visualization of the RRT tree, the selected path and the sonar point cloud: the tool that made planner decisions debuggable.</li>
-          <li>Validation from simulation to hardware: Gazebo, then the test tank, then open-water night operation.</li>
+          <li>Viewpoint optimization: hundreds of candidate views down to a sparse set.</li>
+          <li>Local planner: RRT-Connect via OMPL with octree collision checking.</li>
+          <li>RViz visualization that made planner decisions debuggable.</li>
+          <li>Validated in Gazebo, the test tank and open-water night operation.</li>
         </ul></div>
         <div class="links"><a href="contributions.html#auv">Read more</a></div>
         <div class="tags"><span>OMPL</span><span>RRT-Connect</span><span>Field Robotics</span></div>
@@ -244,13 +244,13 @@
       <div>
         <h3>Humanoid deployments for Fortune 500 customers</h3>
         <div class="venue"><b>Team Lead, Application Engineering</b> · Apptronik, 2024–now</div>
-        <p class="desc">The technical path from customer problem to a validated Apollo deployment on the customer's floor, for Mercedes-Benz, GXO and John Deere.</p>
+        <p class="desc">From customer problem to a validated Apollo deployment on the factory floor.</p>
         <div class="mine"><div class="lbl">My contribution</div><ul>
-          <li>Deployment architecture per customer: robot configuration, end effector, perception, fixturing, work-cell layout, IT/network and integration into customer systems.</li>
-          <li>Three deployments led at Mercedes-Benz, including on-site commissioning and technical validation against production conditions.</li>
-          <li>Co-lead of the safety concept for the humanoid work cell; TÜV Rheinland Functional Safety Engineer (EN ISO 13849-1/-2, EN 62061).</li>
-          <li>Member of the ISO committee writing the first humanoid robot safety standard (ISO/TC 299/WG 12).</li>
-          <li>Technical lead of a team of 4 engineers, growing to 6, across parallel customer programs.</li>
+          <li>Deployment architecture per customer: robot, cell, perception, integration.</li>
+          <li>Three deployments led at Mercedes-Benz, validated on site.</li>
+          <li>Co-lead of the work-cell safety concept; certified Functional Safety Engineer.</li>
+          <li>Member of the ISO committee writing the first humanoid robot safety standard.</li>
+          <li>Technical lead of 4 engineers, growing to 6.</li>
         </ul></div>
         <div class="links"><a href="contributions.html#apptronik">Read more</a></div>
         <div class="tags"><span>Solution Architecture</span><span>Functional Safety</span><span>Deployment</span></div>
@@ -265,12 +265,12 @@
       <div>
         <h3>Fleet management &amp; workcell safety for Digit</h3>
         <div class="venue"><b>Application Engineer</b> · Agility Robotics, 2022–24</div>
-        <p class="desc">The fleet software behind the world's first commercial multi-robot humanoid deployment, four Digits in one Amazon cell in 2023, and the Toyota deployments.</p>
+        <p class="desc">Fleet software behind the first commercial multi-robot humanoid deployment.</p>
         <div class="mine"><div class="lbl">My contribution</div><ul>
-          <li>Co-architected the Fleet Management System: multi-robot coordination, task dispatch, operational data collection and analysis, customer-system integration.</li>
-          <li>Led the integration between the customer's PLC and the fleet manager: signal interface and semantics, handshakes, interlocks, explicit failure behaviour.</li>
-          <li>Delivered Agility's first PLC-based work-cell safety integration under ISO 10218 / ANSI-RIA.</li>
-          <li>Implemented a range of Digit v2 use cases through the SDK, on classical control with fiducial markers.</li>
+          <li>Co-architected the Fleet Management System: dispatch, data, integration.</li>
+          <li>Led the customer-PLC-to-fleet-manager integration.</li>
+          <li>Delivered Agility's first PLC-based work-cell safety integration (ISO 10218).</li>
+          <li>Implemented Digit v2 use cases through the SDK on classical control.</li>
         </ul></div>
         <div class="links"><a href="contributions.html#agility">Read more</a></div>
         <div class="tags"><span>Fleet Management</span><span>PLC / Safety</span><span>Systems Integration</span></div>
